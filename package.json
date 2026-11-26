@@ -1,6 +1,6 @@
 {
   "name": "@datacircle/qwen-code",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find the best GTM APIs. Datacircle's MCP server for Qwen Code, with no key: list every API on the sheet and search its plans, best first.",
   "homepage": "https://datacircle.dev",
   "repository": {
