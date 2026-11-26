@@ -1,0 +1,12 @@
+{
+  "name": "datacircle",
+  "version": "0.1.0",
+  "description": "Find the best GTM APIs. Datacircle's MCP server, with no key: list every API on the sheet and search its plans, best first.",
+  "mcpServers": {
+    "datacircle": {
+      "httpUrl": "https://api.datacircle.dev/mcp",
+      "timeout": 60000
+    }
+  },
+  "contextFileName": "QWEN.md"
+}

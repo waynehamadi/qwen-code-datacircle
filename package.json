@@ -1,0 +1,33 @@
+{
+  "name": "@datacircle/qwen-code",
+  "version": "0.1.0",
+  "description": "Find the best GTM APIs. Datacircle's MCP server for Qwen Code, with no key: list every API on the sheet and search its plans, best first.",
+  "homepage": "https://datacircle.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waynehamadi/qwen-code-datacircle.git"
+  },
+  "bugs": {
+    "url": "https://github.com/waynehamadi/qwen-code-datacircle/issues"
+  },
+  "license": "MIT",
+  "author": "Datacircle (https://datacircle.dev)",
+  "keywords": [
+    "qwen-code",
+    "qwen-code-extension",
+    "qwen-extension",
+    "mcp",
+    "gtm",
+    "api",
+    "datacircle"
+  ],
+  "files": [
+    "qwen-extension.json",
+    "QWEN.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
